@@ -1,4 +1,4 @@
-# Air Beadwork
+# Ghostbrush
 
 Draw beadwork **in the air** with your finger. A webcam tracks your hand, and a
 bead grid overlaid on your live (mirrored) video fills in as you pinch and move —

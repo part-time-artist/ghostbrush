@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react'
 import { getTechnique, DEFAULT_TECHNIQUE, TECHNIQUES } from './techniques'
 import { createHandTracker } from './lib/hands'
 
-// ---- Air Beadwork ---------------------------------------------------------
+// ---- Ghostbrush -------------------------------------------------------------
 // Draw beadwork in the air on a 1-bead grid overlaid on your mirrored webcam.
 // One hand:
 //   • PINCH (thumb+index) over the grid = draw beads along your fingertip.
@@ -553,7 +553,7 @@ export default function App() {
     if (geoRef.current) drawBeads(ctx, geoRef.current, false, false)
     out.toBlob((blob) => {
       const a = document.createElement('a')
-      a.download = `air-beadwork-${Date.now()}.png`
+      a.download = `ghostbrush-${Date.now()}.png`
       a.href = URL.createObjectURL(blob)
       a.click()
       URL.revokeObjectURL(a.href)
@@ -598,7 +598,7 @@ export default function App() {
       )}
       {status !== 'ready' && (
         <div className="splash">
-          <h1>AIR BEADWORK<span className="dot">.</span></h1>
+          <h1>GHOSTBRUSH<span className="dot">.</span></h1>
           {status === 'idle' && (
             <>
               <p>

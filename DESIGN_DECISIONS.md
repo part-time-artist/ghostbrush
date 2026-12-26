@@ -1,4 +1,4 @@
-# Air Beadwork — Design Decisions (living doc)
+# Ghostbrush — Design Decisions (living doc)
 
 A new tool: draw beadwork **in the air** with your finger via webcam. Sibling to
 the main beadwork design tool in `../code`. This file is the single source of
